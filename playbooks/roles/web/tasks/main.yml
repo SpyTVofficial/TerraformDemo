@@ -1,0 +1,29 @@
+- name: Install nginx
+  apt:
+    name: nginx
+    state: present
+    update_cache: true
+
+- name: Ensure /var/www/html exists
+  file:
+    path: /var/www/html
+    state: directory
+    owner: www-data
+    group: www-data
+    mode: '0755'
+
+- name: Copy website files
+  name: Copy website files from repository to web root
+  copy:
+    src: "{{ playbook_dir }}/../page/"
+    dest: /var/www/html/
+    owner: www-data
+    group: www-data
+    mode: '0644'
+    recurse: yes
+
+- name: Ensure nginx is started
+  service:
+    name: nginx
+    state: started
+    enabled: true

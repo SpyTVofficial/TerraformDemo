@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LSS - 24/7 IT Help</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 id="title">LSS - 24/7 IT Help</h1>
+            <nav>
+                <ul>
+                    <li><a href="#services" id="nav-services">Services</a></li>
+                    <li><a href="#about" id="nav-about">About</a></li>
+                    <li><a href="#contact" id="nav-contact">Contact</a></li>
+                </ul>
+                <div class="header-controls">
+                    <div class="language-selector">
+                        <button id="lang-en" onclick="switchLanguage('en')">EN</button>
+                        <button id="lang-fr" onclick="switchLanguage('fr')">FR</button>
+                        <button id="lang-de" onclick="switchLanguage('de')">DE</button>
+                        <button id="lang-lb" onclick="switchLanguage('lb')">LB</button>
+                    </div>
+                    <button id="dark-mode-toggle" onclick="toggleDarkMode()">🌙</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2 id="hero-title">Reliable 24/7 IT Support</h2>
+            <p id="hero-desc">Get expert IT help anytime, anywhere. We solve your tech issues quickly and efficiently.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn primary" id="hero-btn">Get Help Now</a>
+                <button onclick="openChat()" class="btn secondary" id="chat-btn">Chat with Us</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 id="services-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <div class="service-icon">🌐</div>
+                    <h3 id="service-1">Network Support</h3>
+                    <p id="service-1-desc">Troubleshoot and fix network connectivity issues.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">💿</div>
+                    <h3 id="service-2">Software Installation</h3>
+                    <p id="service-2-desc">Install and configure software for your devices.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">🔧</div>
+                    <h3 id="service-3">Data Recovery</h3>
+                    <p id="service-3-desc">Recover lost data from hard drives and devices.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">🛡️</div>
+                    <h3 id="service-4">Security Setup</h3>
+                    <p id="service-4-desc">Implement firewalls, antivirus, and secure your systems.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">💻</div>
+                    <h3 id="service-5">Hardware Repair</h3>
+                    <p id="service-5-desc">Repair and replace faulty computer hardware components.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">☁️</div>
+                    <h3 id="service-6">Cloud Services</h3>
+                    <p id="service-6-desc">Manage and optimize cloud storage and computing solutions.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">🔄</div>
+                    <h3 id="service-7">System Optimization</h3>
+                    <p id="service-7-desc">Improve system performance and speed up your devices.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">🎓</div>
+                    <h3 id="service-8">IT Training</h3>
+                    <p id="service-8-desc">Provide training sessions for your staff on IT best practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 id="about-title">About LittleSpyNetwork</h2>
+            <p id="about-desc">We are a leading IT support company providing round-the-clock assistance to businesses and individuals. Our certified technicians ensure your technology runs smoothly and securely.</p>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2 id="testimonials-title">What Our Clients Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-item">
+                    <p id="testimonial-1">"LSS saved our business during a critical downtime. Their quick response and expertise got us back online in no time."</p>
+                    <cite id="testimonial-1-name">- Jean-Claude Muller</cite>
+                </div>
+                <div class="testimonial-item">
+                    <p id="testimonial-2">"Professional, reliable, and always available 24/7. Highly recommend their IT support services."</p>
+                    <cite id="testimonial-2-name">- Marie Kremer</cite>
+                </div>
+                <div class="testimonial-item">
+                    <p id="testimonial-3">"The data recovery service was a lifesaver. They retrieved all our important files after a hard drive failure."</p>
+                    <cite id="testimonial-3-name">- François Wagner</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="container">
+            <h2 id="features-title">Why Choose LSS</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <h3 id="feature-1">Lightning Fast</h3>
+                    <p id="feature-1-desc">Quick response times and efficient solutions to minimize downtime.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔒</div>
+                    <h3 id="feature-2">Secure</h3>
+                    <p id="feature-2-desc">Top-notch security measures to protect your data and systems.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💡</div>
+                    <h3 id="feature-3">Expert Knowledge</h3>
+                    <p id="feature-3-desc">Certified technicians with years of experience in IT solutions.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌐</div>
+                    <h3 id="feature-4">24/7 Support</h3>
+                    <p id="feature-4-desc">Round-the-clock availability for all your IT needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <h2 id="faq-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary id="faq-1-q">How quickly can you respond to emergency IT issues?</summary>
+                    <p id="faq-1-a">We aim to respond within 30 minutes for emergency issues and within 4 hours for routine requests.</p>
+                </details>
+                <details class="faq-item">
+                    <summary id="faq-2-q">Do you offer on-site support?</summary>
+                    <p id="faq-2-a">Yes, we provide both remote and on-site support depending on your needs and location.</p>
+                </details>
+                <details class="faq-item">
+                    <summary id="faq-3-q">What areas do you service?</summary>
+                    <p id="faq-3-a">We serve clients throughout Luxembourg and can provide remote support globally for specific services.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 id="contact-title">Contact Us</h2>
+            <p id="contact-desc">Ready for help? Reach out to us anytime.</p>
+            <div class="contact-info">
+                <div class="contact-detail">
+                    <strong>Email:</strong> <a href="mailto:itsupport@littlespy.org">itsupport@littlespy.org</a>
+                </div>
+                <div class="contact-detail">
+                    <strong>Phone:</strong> <span id="phone">+352 62 13 12 210</span>
+                </div>
+                <div class="contact-detail">
+                    <strong>Address:</strong> <span id="address">Luxembourg</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 LittleSpyNetwork. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/68e80f0cc7d70e194c7dc0e2/1j757linp';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+
+    <script src="script.js"></script>
+</body>
+</html>

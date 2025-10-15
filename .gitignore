@@ -1,0 +1,27 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Local overrides and CLI history
+.terraform.lock.hcl
+.terraformrc
+terraform.rc
+
+# Generated Ansible private key
+/ansible/inventories/private_key.pem
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
